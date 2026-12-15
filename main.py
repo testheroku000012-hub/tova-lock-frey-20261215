@@ -14,7 +14,7 @@ FORMULA_LINES = (
     "Vary action/camera/light only.",
     "3 LEDGER/shot: seed, refs(sheet+last good frame), LoRA/adapter@0.7 "
     "if avail., wardrobe/prop/background/eyeline/direction. Next starts "
-    "on prev last frame; match-cut on action; log changes first.",
+    "on prev last frame, re-anchor sheet/scene; match-cut on action.",
     "4 VOICE: one preset/clone, bright 8yo, lisp, 150wpm. Lines first, "
     "≤12 words/shot, .3s pauses; lip-sync to waveform; check p/b/m "
     "closures. Ambience/music −28/−18dB; SFX on action frame.",
